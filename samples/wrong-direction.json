@@ -1,0 +1,42 @@
+{
+  "vaults": [
+    {
+      "id": "V-PLAIN",
+      "mode": "plain",
+      "observations": [
+        {
+          "id": "pd",
+          "total_assets": "1000",
+          "total_supply": "999",
+          "fn": "previewDeposit",
+          "input": "10",
+          "output": "10"
+        },
+        {
+          "id": "pm",
+          "total_assets": "1000",
+          "total_supply": "999",
+          "fn": "previewMint",
+          "input": "10",
+          "output": "10"
+        },
+        {
+          "id": "pw",
+          "total_assets": "1000",
+          "total_supply": "999",
+          "fn": "previewWithdraw",
+          "input": "10",
+          "output": "9"
+        },
+        {
+          "id": "pr",
+          "total_assets": "1000",
+          "total_supply": "999",
+          "fn": "previewRedeem",
+          "input": "10",
+          "output": "11"
+        }
+      ]
+    }
+  ]
+}

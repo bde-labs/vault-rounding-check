@@ -1,0 +1,31 @@
+{
+  "vaults": [
+    {
+      "id": "V-PLAIN",
+      "mode": "plain",
+      "probe_deposit": "10000",
+      "observations": []
+    },
+    {
+      "id": "V-VIRT0",
+      "mode": "virtual",
+      "decimals_offset": 0,
+      "probe_deposit": "10000",
+      "observations": []
+    },
+    {
+      "id": "V-VIRT3",
+      "mode": "virtual",
+      "decimals_offset": 3,
+      "probe_deposit": "10000",
+      "observations": []
+    },
+    {
+      "id": "V-VIRT6",
+      "mode": "virtual",
+      "decimals_offset": 6,
+      "probe_deposit": "10000",
+      "observations": []
+    }
+  ]
+}
