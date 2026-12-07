@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vault-rounding-check"
+version = "0.1.0"
+description = "Offline checker that redoes ERC-4626 vault share and asset conversions in exact integers and flags rounding in the wrong direction."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["erc4626", "ethereum", "defi", "vault", "rounding", "solidity", "smart-contracts", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Office/Business :: Financial",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.scripts]
+vault-rounding-check = "vault_rounding_check.cli:main_cli"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/vault-rounding-check"
+Repository = "https://github.com/bde-labs/vault-rounding-check"
+Issues = "https://github.com/bde-labs/vault-rounding-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["vault_rounding_check*"]

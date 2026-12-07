@@ -1,0 +1,59 @@
+{
+  "vaults": [
+    {
+      "id": "V-MIX",
+      "mode": "plain",
+      "observations": [
+        {
+          "id": "inflated",
+          "total_assets": "20001",
+          "total_supply": "1",
+          "fn": "deposit",
+          "input": "10000",
+          "output": "0"
+        },
+        {
+          "id": "free-withdraw",
+          "total_assets": "3000",
+          "total_supply": "1000",
+          "fn": "previewWithdraw",
+          "input": "2",
+          "output": "0"
+        },
+        {
+          "id": "dust",
+          "total_assets": "1000",
+          "total_supply": "999",
+          "fn": "previewRedeem",
+          "input": "1",
+          "output": "0"
+        },
+        {
+          "id": "p1",
+          "total_assets": "1000",
+          "total_supply": "999",
+          "fn": "previewDeposit",
+          "input": "10",
+          "output": "9"
+        },
+        {
+          "id": "a1",
+          "total_assets": "1000",
+          "total_supply": "999",
+          "fn": "deposit",
+          "input": "10",
+          "output": "8",
+          "pair": "p1"
+        },
+        {
+          "id": "fee",
+          "total_assets": "1000",
+          "total_supply": "999",
+          "fn": "convertToShares",
+          "input": "10",
+          "output": "8"
+        }
+      ]
+    }
+  ]
+}
